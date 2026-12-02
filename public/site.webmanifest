@@ -1,0 +1,30 @@
+{
+  "name": "FC27 Cheats",
+  "short_name": "FC27",
+  "description": "FC27 Cheats for EA SPORTS FC 27 on Windows: product guides, utilities, and setup notes.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0614",
+  "theme_color": "#0a0614",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png?v=12",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/brand/brand-logo-512.webp?v=11",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-32.png?v=12",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}
